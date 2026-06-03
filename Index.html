@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="description" content="Portfolio Website">
+  <meta name="keywords" content="AL-avin Marco, Avin , Gonzales, Marco, Resume, CV, Portfolio , Portfolio website">
+  <meta name="author" content="AL-avin Gonzales Marco, Avin Marco ">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  
+  <title>Al-Avin Marco | IT Portfolio</title>
+  <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap)" rel="stylesheet"/>
+  <link rel="stylesheet" href="[cdnjs.cloudflare.com](https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css)"/>
+
+  <link rel="icon" href="Picture1.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div class="scroll-indicator" id="scrollBar"></div>
+
+
+<div class="shape shape-1"></div>
+<div class="shape shape-2"></div>
+
+
+<canvas id="particles"></canvas>
+
+            <!-- Nav -->
+<nav id="navbar">
+  <div class="nav-logo">AAM<span style="color:var(--cyan);">.</span></div>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#" onclick="showSection('home')" class="active" data-section="home"><i class="fa fa-house" style="margin-right:5px;font-size:0.75rem"></i>Home</a></li>
+    <li><a href="#" onclick="showSection('about')" data-section="about"><i class="fa fa-user" style="margin-right:5px;font-size:0.75rem"></i>About</a></li>
+    <li><a href="#" onclick="showSection('skills')" data-section="skills"><i class="fa fa-code" style="margin-right:5px;font-size:0.75rem"></i>Skills</a></li>
+    <li><a href="#" onclick="showSection('experience')" data-section="experience"><i class="fa fa-briefcase" style="margin-right:5px;font-size:0.75rem"></i>Experience</a></li>
+    <li><a href="#" onclick="showSection('education')" data-section="education"><i class="fa fa-graduation-cap" style="margin-right:5px;font-size:0.75rem"></i>Education</a></li>
+    <li><a href="#" onclick="showSection('contact')" data-section="contact"><i class="fa fa-envelope" style="margin-right:5px;font-size:0.75rem"></i>Contact</a></li>
+  </ul>
+</nav>
+
+            <!--Home-->
+<section class="section active" id="home">
+  <div class="hero-inner">
+    <div class="hero-photo-wrap">
+      <img class="hero-photo" src="Picture1.png"/>
+      <span class="hero-badge">🎓 IT Student</span>
+    </div>
+    <div class="hero-greeting">Hello, World!</div>
+    <div class="hero-name">
+      <span class="first">Al-Avin </span><span class="last">Marco</span>
+    </div>
+    <div class="hero-role">
+      <span>Information Technology Student</span> &amp; Aspiring Web Developer
+    </div>
+    <p class="hero-summary">
+      Entry-level IT student with a passion for web development and technology. Combining technical skills with strong customer service experience to build a career in software development.
+    </p>
+    <div class="hero-buttons">
+      <button class="btn-primary" onclick="showSection('experience')"><i class="fa fa-briefcase" style="margin-right:8px"></i>View Experience</button>
+      <button class="btn-outline" onclick="showSection('contact')"><i class="fa fa-paper-plane" style="margin-right:8px"></i>Get In Touch</button>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-number">2+</div>
+        <div class="stat-label">Years Work Exp.</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">9+</div>
+        <div class="stat-label">Tech Skills</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">5</div>
+        <div class="stat-label">Schools</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+            <!--ABOUT-->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Who I Am</div>
+      <h2 class="section-title">About <span>Me</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-photo-col">
+        <div style="position:relative;display:inline-block">
+          <img class="about-photo" src="Abtphoto.jpg"/>
+          <div class="about-photo-deco"></div>
+        </div>
+      </div>
+      <div class="about-text">
+        <h3>Al-Avin Gonzales Marco</h3>
+        <p>
+          I'm an entry-level Information Technology student currently pursuing my BS IT degree at AMA University in Makati City. My journey in tech is driven by genuine curiosity and a passion for building things on the web.
+        </p>
+        <p>
+          Before diving full-time into IT, I built real-world professional skills working as Front Office Staff at hospitality establishments in Palawan — sharpening my communication, problem-solving, and teamwork abilities that now complement my technical growth.
+        </p>
+        <p>
+          I'm eager to learn, adapt quickly, and contribute meaningfully to any IT team I join. My goal is to become a well-rounded developer with both technical depth and strong interpersonal skills.
+        </p>
+        <div class="info-grid">
+          <div class="info-item">
+            <i class="fa fa-map-marker-alt"></i>
+            <div><span>Location</span><br/><strong>Makati City, Metro Manila</strong></div>
+          </div>
+          <div class="info-item">
+            <i class="fa fa-phone"></i>
+            <div><span>Phone</span><br/><strong>09083567358</strong></div>
+          </div>
+          <div class="info-item">
+            <i class="fa fa-envelope"></i>
+            <div><span>Email</span><br/><strong>avingonzalesmarco@gmail.com</strong></div>
+          </div>
+          <div class="info-item">
+            <i class="fa fa-graduation-cap"></i>
+            <div><span>Degree</span><br/><strong>BS Information Technology</strong></div>
+          </div>
+          <div class="info-item">
+            <i class="fa fa-university"></i>
+            <div><span>University</span><br/><strong>AMA University, Makati</strong></div>
+          </div>
+          <div class="info-item">
+            <i class="fa fa-circle" style="color:#22c55e;font-size:0.6rem"></i>
+            <div><span>Status</span><br/><strong>Open to Opportunities</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+           <!--SKILLS-->
+<section class="section" id="skills">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">What I Know</div>
+      <h2 class="section-title">Technical <span>Skills</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="skills-grid" id="skillsGrid">
+      <!-- Cards injected by JS -->
+    </div>
+    <div class="skills-tags">
+      <span class="tag">HTML</span>
+      <span class="tag">CSS</span>
+      <span class="tag">JavaScript</span>
+      <span class="tag">PHP</span>
+      <span class="tag">C</span>
+      <span class="tag">C++</span>
+      <span class="tag">Java</span>
+      <span class="tag">Microsoft Office</span>
+      <span class="tag">Hardware Troubleshooting</span>
+      <span class="tag">Software Troubleshooting</span>
+      <span class="tag">Customer Service</span>
+      <span class="tag">Problem Solving</span>
+    </div>
+  </div>
+</section>
+
+        <!-- EXPERIENCE -->
+<section class="section" id="experience">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">My Journey</div>
+      <h2 class="section-title">Work <span>Experience</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-header">
+            <div class="timeline-title">Front Office Staff</div>
+            <span class="timeline-period">Feb 2023 – Jun 2024</span>
+          </div>
+          <div class="timeline-company"><i class="fa fa-building"></i>Paolyn Houseboats Coron Island, Coron, Palawan</div>
+          <ul class="timeline-bullets">
+            <li>Assisted guests with inquiries, reservations, and concerns, ensuring high satisfaction rates.</li>
+            <li>Maintained records and handled administrative tasks with accuracy and efficiency.</li>
+            <li>Provided excellent customer service and effective problem resolution.</li>
+            <li>Worked collaboratively with team members to support smooth daily operations.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-header">
+            <div class="timeline-title">Front Office Staff</div>
+            <span class="timeline-period">Feb 2022 – Jan 2023</span>
+          </div>
+          <div class="timeline-company"><i class="fa fa-building"></i>Sunlight Guest Hotel, Coron, Palawan</div>
+          <ul class="timeline-bullets">
+            <li>Managed guest check-ins and check-outs with professionalism and efficiency.</li>
+            <li>Handled customer inquiries professionally and in a timely manner.</li>
+            <li>Maintained reservation and guest information records with high accuracy.</li>
+            <li>Assisted in resolving guest concerns, ensuring positive experiences.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+        <!--EDUCATION -->
+<section class="section" id="education">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Academic Background</div>
+      <h2 class="section-title">My <span>Education</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="edu-grid">
+      <div class="edu-card">
+        <div class="edu-icon">🎓</div>
+        <div class="edu-body">
+          <div class="edu-degree">Bachelor of Science in Information Technology</div>
+          <div class="edu-school">AMA University, Makati City</div>
+          <div class="edu-period"><i class="fa fa-calendar"></i> June 2025 – Present <span style="margin-left:0.8rem;background:rgba(34,197,94,0.15);border:1px solid rgba(34,197,94,0.4);color:#22c55e;font-size:0.7rem;padding:0.15rem 0.6rem;border-radius:10px;font-weight:600;">Current</span></div>
+        </div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-icon">💻</div>
+        <div class="edu-body">
+          <div class="edu-degree">Bachelor of Science in Information Technology</div>
+          <div class="edu-school">Bestlink College of the Philippines, Novaliches, Quezon City</div>
+          <div class="edu-period"><i class="fa fa-calendar"></i> July 2024 – June 2025</div>
+        </div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-icon">🏗️</div>
+        <div class="edu-body">
+          <div class="edu-degree">Bachelor of Science in Civil Engineering</div>
+          <div class="edu-school">PCIC, Occidental Mindoro</div>
+          <div class="edu-period"><i class="fa fa-calendar"></i> 2019 – 2021</div>
+        </div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-icon">📚</div>
+        <div class="edu-body">
+          <div class="edu-degree">Secondary Education</div>
+          <div class="edu-school">Faith Adventist Academy, Taytay Palawan</div>
+          <div class="edu-period"><i class="fa fa-calendar"></i> 2013 – 2017</div>
+        </div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-icon">🌊</div>
+        <div class="edu-body">
+          <div class="edu-degree">Primary Education</div>
+          <div class="edu-school">Sea and Hills Adventist School, Agutaya Palawan</div>
+          <div class="edu-period"><i class="fa fa-calendar"></i> 2008 – 2013</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+        <!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Reach Out</div>
+      <h2 class="section-title">Get In <span>Touch</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Let's Connect!</h3>
+        <p>I'm currently open to internship opportunities, entry-level IT positions, and collaborative projects. Whether you have a question or just want to say hi — my inbox is always open.</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contact-detail">
+              <strong>Email</strong>
+              <span>avingonzalesmarco@gmail.com</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <div class="contact-detail">
+              <strong>Phone</strong>
+              <span>09083567358</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="contact-detail">
+              <strong>Location</strong>
+              <span>Chino Roces Ave., Legazpi Village, Makati City</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form">
+        <h4>Send a Message</h4>
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" placeholder="e.g. Avin Marco"/>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="you@example.com"/>
+        </div>
+        <div class="form-group">
+          <label>Subject</label>
+          <input type="text" placeholder="How can I help?"/>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea placeholder="Write your message here..."></textarea>
+        </div>
+        <button class="form-submit" onclick="handleFormSubmit(this)">
+          <i class="fa fa-paper-plane" style="margin-right:8px"></i>Send Message
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+
+
+(function injectPhoto() {
+  const canvas = document.createElement('canvas');
+  canvas.width = 400; canvas.height = 400;
+  const ctx = canvas.getContext('2d');
+  // Gradient background
+  const g = ctx.createLinearGradient(0,0,400,400);
+  g.addColorStop(0, '#1a3a7c');
+  g.addColorStop(1, '#0a0f2c');
+  ctx.fillStyle = g;
+  ctx.fillRect(0,0,400,400);
+  // Initials
+  ctx.fillStyle = 'rgba(37,99,235,0.3)';
+  ctx.beginPath();
+  ctx.arc(200,200,160,0,Math.PI*2);
+  ctx.fill();
+  ctx.fillStyle = '#60a5fa';
+  ctx.font = 'bold 120px Inter, sans-serif';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillText('AM', 200, 200);
+  const dataUrl = canvas.toDataURL();
+  document.querySelectorAll('#heroPhoto, #aboutPhoto').forEach(el => {
+    if(el.src.includes('PHOTO_BASE64_PLACEHOLDER')) el.src = dataUrl;
+  });
+})();
+
+// PARTICLES
+const canvas = document.getElementById('particles');
+const ctx = canvas.getContext('2d');
+let particles = [];
+
+function resize() {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+}
+resize();
+window.addEventListener('resize', resize);
+
+class Particle {
+  constructor() { this.reset(); }
+  reset() {
+    this.x = Math.random() * canvas.width;
+    this.y = Math.random() * canvas.height;
+    this.size = Math.random() * 2 + 0.5;
+    this.speedX = (Math.random() - 0.5) * 0.4;
+    this.speedY = (Math.random() - 0.5) * 0.4;
+    this.opacity = Math.random() * 0.5 + 0.1;
+  }
+  update() {
+    this.x += this.speedX;
+    this.y += this.speedY;
+    if(this.x < 0 || this.x > canvas.width || this.y < 0 || this.y > canvas.height) this.reset();
+  }
+  draw() {
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+    ctx.fillStyle = `rgba(96,165,250,${this.opacity})`;
+    ctx.fill();
+  }
+}
+
+for(let i = 0; i < 100; i++) particles.push(new Particle());
+
+function drawConnections() {
+  for(let a = 0; a < particles.length; a++) {
+    for(let b = a + 1; b < particles.length; b++) {
+      const dx = particles[a].x - particles[b].x;
+      const dy = particles[a].y - particles[b].y;
+      const dist = Math.sqrt(dx*dx + dy*dy);
+      if(dist < 120) {
+        ctx.beginPath();
+        ctx.moveTo(particles[a].x, particles[a].y);
+        ctx.lineTo(particles[b].x, particles[b].y);
+        ctx.strokeStyle = `rgba(37,99,235,${0.12 * (1 - dist/120)})`;
+        ctx.lineWidth = 0.7;
+        ctx.stroke();
+      }
+    }
+  }
+}
+
+function animateParticles() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  particles.forEach(p => { p.update(); p.draw(); });
+  drawConnections();
+  requestAnimationFrame(animateParticles);
+}
+animateParticles();
+
+// SECTION SWITCHING 
+function showSection(id) {
+  event && event.preventDefault();
+  const current = document.querySelector('.section.active');
+  const next = document.getElementById(id);
+  if(!next || current === next) return;
+
+  current.style.animation = 'fadeSlideOut 0.3s ease forwards';
+  setTimeout(() => {
+    current.classList.remove('active');
+    current.style.animation = '';
+    next.classList.add('active');
+    next.style.animation = 'none';
+    next.offsetHeight; // reflow
+    next.style.animation = 'fadeSlideIn 0.5s ease forwards';
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+
+    // Trigger skill bars
+    if(id === 'skills') setTimeout(animateSkillBars, 200);
+  }, 250);
+
+  // Update nav
+  document.querySelectorAll('.nav-links a').forEach(a => {
+    a.classList.toggle('active', a.dataset.section === id);
+  });
+
+  // Close mobile menu
+  document.getElementById('navLinks').classList.remove('open');
+}
+
+// SKILLS DATA 
+const skillsData = [
+  { name: 'HTML', level: 'Intermediate', pct: 70, icon: '🌐', color: '#e34c26' },
+  { name: 'CSS', level: 'Intermediate', pct: 65, icon: '🎨', color: '#264de4' },
+  { name: 'JavaScript', level: 'Basic', pct: 40, icon: '⚡', color: '#f7df1e' },
+  { name: 'PHP', level: 'Basic', pct: 35, icon: '🐘', color: '#8892be' },
+  { name: 'C', level: 'Basic', pct: 35, icon: '⚙️', color: '#5c6bc0' },
+  { name: 'C++', level: 'Basic', pct: 35, icon: '🔧', color: '#00599c' },
+  { name: 'Java', level: 'Basic', pct: 30, icon: '☕', color: '#f89820' },
+  { name: 'Microsoft Office', level: 'Proficient', pct: 80, icon: '📊', color: '#d83b01' },
+  { name: 'Hardware & Software Troubleshooting', level: 'Basic', pct: 45, icon: '🔩', color: '#06b6d4' },
+];
+
+function buildSkillCards() {
+  const grid = document.getElementById('skillsGrid');
+  grid.innerHTML = skillsData.map(s => `
+    <div class="skill-card">
+      <div class="skill-header">
+        <div class="skill-icon" style="background:rgba(${hexToRgb(s.color)},0.15)">${s.icon}</div>
+        <div>
+          <div class="skill-name">${s.name}</div>
+          <div class="skill-level-label">${s.level}</div>
+        </div>
+      </div>
+      <div class="skill-bar-wrap">
+        <div class="skill-bar" data-pct="${s.pct}"></div>
+      </div>
+    </div>
+  `).join('');
+}
+
+function hexToRgb(hex) {
+  const r = parseInt(hex.slice(1,3),16);
+  const g = parseInt(hex.slice(3,5),16);
+  const b = parseInt(hex.slice(5,7),16);
+  return `${r},${g},${b}`;
+}
+
+function animateSkillBars() {
+  document.querySelectorAll('.skill-bar').forEach(bar => {
+    bar.style.width = bar.dataset.pct + '%';
+  });
+}
+
+buildSkillCards();
+
+// SCROLL PROGRESS
+window.addEventListener('scroll', () => {
+  const doc = document.documentElement;
+  const pct = (doc.scrollTop / (doc.scrollHeight - doc.clientHeight)) * 100;
+  document.getElementById('scrollBar').style.width = pct + '%';
+});
+
+// HAMBURGER 
+document.getElementById('hamburger').addEventListener('click', () => {
+  document.getElementById('navLinks').classList.toggle('open');
+});
+
+// FORM SUBMIT 
+function handleFormSubmit(btn) {
+  btn.innerHTML = '<i class="fa fa-check" style="margin-right:8px"></i>Message Sent!';
+  btn.style.background = 'linear-gradient(135deg,#22c55e,#16a34a)';
+  btn.disabled = true;
+  setTimeout(() => {
+    btn.innerHTML = '<i class="fa fa-paper-plane" style="margin-right:8px"></i>Send Message';
+    btn.style.background = '';
+    btn.disabled = false;
+  }, 3000);
+}
+
+//  NAVBAR SCROLL SHADOW 
+window.addEventListener('scroll', () => {
+  document.getElementById('navbar').style.boxShadow =
+    window.scrollY > 10 ? '0 4px 30px rgba(0,0,0,0.4)' : 'none';
+});
+</script>
+</body>
+</html>
